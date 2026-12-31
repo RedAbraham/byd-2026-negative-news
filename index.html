@@ -713,6 +713,49 @@
       color: #fff;
     }
 
+    .card-title-link {
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+
+    .card-title-link:focus-visible {
+      outline: 2px solid var(--ink);
+      outline-offset: 2px;
+      border-radius: 4px;
+    }
+
+    .card-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 2px;
+    }
+
+    .card-archive-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--hr);
+      background: var(--hr-soft);
+      border: 1px solid var(--hr-border);
+      border-radius: 5px;
+      padding: 4px 10px;
+      text-decoration: none;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .card-archive-btn:hover,
+    .card-archive-btn:focus-visible {
+      background: var(--hr);
+      border-color: var(--hr);
+      color: #fff;
+      outline: none;
+    }
+
     /* Desktop hover popover */
     .popover {
       position: fixed;
@@ -1197,6 +1240,11 @@
         return parts.join("");
       }
 
+      function resolveArchiveUrl(path) {
+        if (!path || !path.startsWith("archives/")) return null;
+        return `https://github.com/RedAbraham/byd-2026-negative-news/blob/main/${encodeURI(path)}`;
+      }
+
       function renderSourceLinks(ev) {
         const t = I18N[state.lang];
         const links = (ev.sources || [])
@@ -1207,7 +1255,7 @@
           })
           .filter(Boolean);
         if (ev.archive) {
-          const href = safeUrl(ev.archive);
+          const href = resolveArchiveUrl(ev.archive);
           if (href) {
             links.push(`<a class="source-chip source-chip-archive" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t.archiveLabel)} ↗</a>`);
           }
@@ -1305,6 +1353,11 @@
             const hasQ = ev.tags.includes("quality");
             const hasHr = ev.tags.includes("human_rights");
 
+            const archiveHref = resolveArchiveUrl(ev.archive);
+            const archiveBtnHtml = archiveHref
+              ? `<div class="card-actions"><a class="card-archive-btn" href="${escapeHtml(archiveHref)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t.archiveLabel)} ↗</a></div>`
+              : "";
+
             return `
               <li class="timeline-item" data-id="${escapeHtml(ev.id)}" data-has-quality="${hasQ}" data-has-hr="${hasHr}">
                 <div class="timeline-date">
@@ -1315,22 +1368,24 @@
                   <span class="timeline-dot"></span>
                 </div>
                 <div class="card-slot">
-                  <a
-                    class="event-card"
-                    href="${escapeHtml(primaryHref)}"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    data-id="${escapeHtml(ev.id)}"
-                  >
-                    <div class="card-row">
-                      <h3 class="card-title">${escapeHtml(title)}</h3>
-                      ${renderBadges(ev) ? `<div class="card-meta">${renderBadges(ev)}</div>` : ""}
-                    </div>
+                  <div class="event-card" data-id="${escapeHtml(ev.id)}">
+                    <a
+                      class="card-title-link"
+                      href="${escapeHtml(primaryHref)}"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <div class="card-row">
+                        <h3 class="card-title">${escapeHtml(title)}</h3>
+                        ${renderBadges(ev) ? `<div class="card-meta">${renderBadges(ev)}</div>` : ""}
+                      </div>
+                    </a>
+                    ${archiveBtnHtml}
                     <div class="inline-detail">
                       <div>${escapeHtml(summary)}</div>
                       <div class="inline-links">${renderSourceLinks(ev)}</div>
                     </div>
-                  </a>
+                  </div>
                 </div>
               </li>
             `;
@@ -1352,7 +1407,8 @@
         els.timeline.querySelectorAll(".timeline-item").forEach((item) => {
           const ev = byId.get(item.dataset.id);
           const card = item.querySelector(".event-card");
-          if (!ev || !card) return;
+          const titleLink = item.querySelector(".card-title-link");
+          if (!ev || !card || !titleLink) return;
 
           if (canHover) {
             item.addEventListener("mouseenter", () => {
@@ -1364,15 +1420,15 @@
               showPopover(ev, card);
             });
             item.addEventListener("mouseleave", scheduleHidePopover);
-            card.addEventListener("focus", () => {
+            titleLink.addEventListener("focus", () => {
               item.classList.add("is-hovered");
               hoveredItemEl = item;
               showPopover(ev, card);
             });
-            card.addEventListener("blur", scheduleHidePopover);
+            titleLink.addEventListener("blur", scheduleHidePopover);
           } else {
             card.addEventListener("click", (e) => {
-              if (e.target.closest(".source-chip")) return;
+              if (e.target.closest(".source-chip") || e.target.closest(".card-archive-btn")) return;
               if (!item.classList.contains("is-expanded")) {
                 e.preventDefault();
                 els.timeline.querySelectorAll(".timeline-item.is-expanded").forEach((other) => {
