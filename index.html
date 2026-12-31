@@ -1,0 +1,1448 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BYD 2026 Negative News Archive</title>
+  <meta name="description"
+    content="Chronological archive of publicly reported BYD negative news in 2026 with source links." />
+  <style>
+    :root {
+      --bg: #fafaf7;
+      --surface: #ffffff;
+      --surface-muted: #f2f1ec;
+      --ink: #171716;
+      --ink-secondary: #4e4e4a;
+      --ink-muted: #777670;
+      --border: #e4e2da;
+      --border-strong: #cfccc2;
+      --rail: #dcd9d0;
+      --accent: #1d4e89;
+      --accent-soft: #e8f1fb;
+      --accent-border: #adc9ea;
+      --hr: #a61e2a;
+      --hr-soft: #fcecef;
+      --hr-border: #eab7be;
+      --warn: #8a5a00;
+      --warn-soft: #fef6e4;
+      --warn-border: #e5c678;
+      --bar: #2d2d2a;
+      --bar-hover: #a61e2a;
+      --bar-track: #efeee8;
+      --shadow: 0 12px 32px rgba(23, 23, 22, 0.12), 0 2px 6px rgba(23, 23, 22, 0.06);
+      --card-shadow: 0 2px 6px rgba(23, 23, 22, 0.045);
+      --card-shadow-hover: 0 8px 20px rgba(23, 23, 22, 0.09);
+      --serif: Georgia, "Times New Roman", "Songti SC", "Noto Serif SC", serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --date-col: 84px;
+      --rail-col: 34px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Masthead */
+    .masthead {
+      padding: 40px 0 24px;
+      border-bottom: 2px solid var(--ink);
+    }
+
+    .masthead-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .kicker {
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      font-family: var(--serif);
+      font-size: clamp(26px, 4vw, 36px);
+      font-weight: 700;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      margin: 0 0 10px;
+      color: var(--ink);
+    }
+
+    .subtitle {
+      font-size: 14.5px;
+      color: var(--ink-secondary);
+      margin: 0;
+      max-width: 640px;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+      padding-top: 2px;
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      overflow: hidden;
+      background: var(--surface);
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--ink-secondary);
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 10px;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .lang-btn+.lang-btn {
+      border-left: 1px solid var(--border);
+    }
+
+    .lang-btn[aria-pressed="true"] {
+      background: var(--ink);
+      color: #fff;
+    }
+
+    .repo-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      text-decoration: none;
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      padding: 6px 10px;
+      background: var(--surface);
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .repo-link:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+    }
+
+    .disclaimer {
+      margin: 14px 0 0;
+      padding: 10px 12px;
+      background: var(--surface-muted);
+      border-left: 3px solid var(--border-strong);
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+    }
+
+    /* Monthly distribution mini bar chart */
+    .chart-section {
+      padding: 20px 0 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .chart-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 12px;
+      gap: 12px;
+    }
+
+    .chart-title {
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      font-weight: 600;
+    }
+
+    .chart-meta {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      color: var(--ink-secondary);
+    }
+
+    .chart-grid {
+      display: grid;
+      grid-template-columns: repeat(9, minmax(0, 1fr));
+      gap: 8px;
+      align-items: end;
+    }
+
+    .chart-col {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      padding: 4px 2px 2px;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: background 0.15s ease;
+    }
+
+    .chart-col:hover,
+    .chart-col:focus-visible {
+      background: var(--surface-muted);
+      outline: none;
+    }
+
+    .chart-col:disabled {
+      opacity: 0.4;
+      cursor: default;
+    }
+
+    .chart-col:disabled:hover {
+      background: transparent;
+    }
+
+    .chart-count {
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .chart-track {
+      width: 100%;
+      max-width: 44px;
+      height: 54px;
+      background: var(--bar-track);
+      border-radius: 3px;
+      display: flex;
+      align-items: flex-end;
+      overflow: hidden;
+    }
+
+    .chart-bar {
+      width: 100%;
+      height: 0;
+      background: var(--bar);
+      border-radius: 3px 3px 0 0;
+      transition: height 0.25s ease, background 0.15s ease;
+    }
+
+    .chart-col:hover:not(:disabled) .chart-bar,
+    .chart-col:focus-visible:not(:disabled) .chart-bar {
+      background: var(--bar-hover);
+    }
+
+    .chart-col.is-active .chart-bar {
+      background: var(--accent);
+    }
+
+    .chart-label {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+      line-height: 1;
+    }
+
+    /* Sticky filter bar */
+    .controls-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(250, 250, 247, 0.94);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 0;
+    }
+
+    .filter-group {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .filter-btn {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink-secondary);
+      font-family: var(--sans);
+      font-size: 12.5px;
+      font-weight: 500;
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.15s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+    }
+
+    .filter-btn .pill-count {
+      font-family: var(--mono);
+      font-size: 11px;
+      opacity: 0.72;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .filter-btn[data-filter="all"][aria-pressed="true"] {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #fff;
+    }
+
+    .filter-btn[data-filter="quality"][aria-pressed="true"] {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .filter-btn[data-filter="human_rights"][aria-pressed="true"] {
+      background: var(--hr);
+      border-color: var(--hr);
+      color: #fff;
+    }
+
+    .right-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex: 1 1 240px;
+      justify-content: flex-end;
+    }
+
+    .search-input {
+      width: 100%;
+      max-width: 220px;
+      font-family: var(--sans);
+      font-size: 12.5px;
+      color: var(--ink);
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      padding: 5px 10px;
+      outline: none;
+      transition: border-color 0.15s ease;
+    }
+
+    .search-input:focus {
+      border-color: var(--ink);
+    }
+
+    .sort-btn {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink-secondary);
+      font-family: var(--mono);
+      font-size: 11.5px;
+      padding: 5px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+
+    .sort-btn:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+    }
+
+    /* Timeline */
+    main {
+      padding: 20px 0 64px;
+    }
+
+    .month-group {
+      margin-bottom: 28px;
+      scroll-margin-top: 72px;
+    }
+
+    .month-heading {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      margin: 0 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+      font-family: var(--serif);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .month-heading.is-highlighted {
+      color: var(--hr);
+      border-bottom-color: var(--hr-border);
+    }
+
+    .month-heading-count {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--ink-muted);
+    }
+
+    .timeline-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      position: relative;
+    }
+
+    .timeline-item {
+      display: grid;
+      grid-template-columns: var(--date-col) var(--rail-col) minmax(0, 1fr);
+      align-items: stretch;
+      position: relative;
+    }
+
+    .timeline-date {
+      padding: 20px 8px 18px 0;
+      text-align: right;
+      font-family: var(--mono);
+      font-variant-numeric: tabular-nums;
+      line-height: 1.3;
+      color: var(--ink-secondary);
+      user-select: none;
+    }
+
+    .timeline-date .day {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .timeline-date .time {
+      display: block;
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+
+    .timeline-rail {
+      position: relative;
+      display: flex;
+      justify-content: center;
+    }
+
+    .timeline-rail::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 2px;
+      transform: translateX(-50%);
+      background: var(--rail);
+    }
+
+    .timeline-item:first-child .timeline-rail::before {
+      top: 26px;
+    }
+
+    .timeline-item:last-child .timeline-rail::before {
+      bottom: calc(100% - 28px);
+    }
+
+    .timeline-dot {
+      position: relative;
+      z-index: 1;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--surface);
+      border: 2.5px solid var(--ink-secondary);
+      margin-top: 23px;
+      transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .timeline-item.is-hovered .timeline-dot,
+    .timeline-item:hover .timeline-dot {
+      transform: scale(1.28);
+      background: var(--ink);
+      border-color: var(--ink);
+    }
+
+    .timeline-item[data-has-hr="true"] .timeline-dot {
+      border-color: var(--hr);
+      background: var(--hr-soft);
+    }
+
+    .timeline-item[data-has-hr="true"]:hover .timeline-dot,
+    .timeline-item[data-has-hr="true"].is-hovered .timeline-dot {
+      background: var(--hr);
+    }
+
+    .timeline-item[data-has-quality="true"][data-has-hr="false"] .timeline-dot {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .timeline-item[data-has-quality="true"][data-has-hr="false"]:hover .timeline-dot,
+    .timeline-item[data-has-quality="true"][data-has-hr="false"].is-hovered .timeline-dot {
+      background: var(--accent);
+    }
+
+    .card-slot {
+      padding: 8px 0 10px;
+      min-width: 0;
+    }
+
+    .event-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-left: 4px solid #bdbab0;
+      border-radius: 8px;
+      padding: 16px 20px;
+      box-shadow: var(--card-shadow);
+      text-decoration: none;
+      color: var(--ink);
+      transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease, background 0.15s ease;
+      cursor: pointer;
+    }
+
+    /* Distinct color accents for Quality vs Human Rights cards */
+    .timeline-item[data-has-quality="true"][data-has-hr="false"] .event-card {
+      border-color: var(--accent-border);
+      border-left: 5px solid var(--accent);
+      background: linear-gradient(90deg, rgba(232, 241, 251, 0.45) 0%, #ffffff 34%);
+    }
+
+    .timeline-item[data-has-hr="true"][data-has-quality="false"] .event-card {
+      border-color: var(--hr-border);
+      border-left: 5px solid var(--hr);
+      background: linear-gradient(90deg, rgba(252, 236, 239, 0.55) 0%, #ffffff 34%);
+    }
+
+    .timeline-item[data-has-quality="true"][data-has-hr="true"] .event-card {
+      border-color: var(--border-strong);
+      border-left: 5px solid transparent;
+      background:
+        linear-gradient(90deg, rgba(252, 236, 239, 0.42) 0%, #ffffff 36%) padding-box,
+        linear-gradient(180deg, var(--accent) 0%, var(--accent) 50%, var(--hr) 50%, var(--hr) 100%) border-box;
+    }
+
+    .event-card:hover,
+    .event-card:focus-visible,
+    .timeline-item.is-hovered .event-card {
+      border-color: var(--ink);
+      box-shadow: var(--card-shadow-hover);
+      transform: translateY(-1px);
+      outline: none;
+    }
+
+    .timeline-item[data-has-quality="true"][data-has-hr="false"] .event-card:hover,
+    .timeline-item[data-has-quality="true"][data-has-hr="false"].is-hovered .event-card {
+      border-color: var(--accent);
+    }
+
+    .timeline-item[data-has-hr="true"][data-has-quality="false"] .event-card:hover,
+    .timeline-item[data-has-hr="true"][data-has-quality="false"].is-hovered .event-card {
+      border-color: var(--hr);
+    }
+
+    .card-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .card-title {
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.44;
+      color: var(--ink);
+      margin: 0;
+    }
+
+    .card-meta {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      flex-shrink: 0;
+      padding-top: 2px;
+    }
+
+    .badge {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      line-height: 1.35;
+      white-space: nowrap;
+      border: 1px solid transparent;
+    }
+
+    .badge-quality {
+      color: var(--accent);
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+    }
+
+    .badge-hr {
+      color: var(--hr);
+      background: var(--hr-soft);
+      border-color: var(--hr-border);
+    }
+
+    .badge-unverified {
+      color: var(--warn);
+      background: var(--warn-soft);
+      border-color: var(--warn-border);
+      border-style: dashed;
+    }
+
+    /* Inline detail panel (used on touch/mobile tap) */
+    .inline-detail {
+      display: none;
+      margin-top: 4px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      line-height: 1.6;
+    }
+
+    .timeline-item.is-expanded .inline-detail {
+      display: block;
+    }
+
+    .inline-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .source-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--accent);
+      text-decoration: none;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      border-radius: 4px;
+      padding: 3px 8px;
+    }
+
+    .source-chip:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .source-chip-archive {
+      color: var(--hr);
+      background: var(--hr-soft);
+      border-color: var(--hr-border);
+    }
+
+    .source-chip-archive:hover {
+      background: var(--hr);
+      border-color: var(--hr);
+      color: #fff;
+    }
+
+    /* Desktop hover popover */
+    .popover {
+      position: fixed;
+      z-index: 50;
+      width: min(440px, calc(100vw - 32px));
+      background: var(--surface);
+      border: 1px solid var(--ink);
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+      padding: 14px 16px;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(4px);
+      transition: opacity 0.14s ease, transform 0.14s ease, visibility 0.14s ease;
+      pointer-events: none;
+    }
+
+    /* Invisible hover bridge so moving between card and popover doesn't drop focus */
+    .popover::before {
+      content: "";
+      position: absolute;
+      left: -8px;
+      right: -8px;
+      top: -12px;
+      bottom: -12px;
+      z-index: -1;
+    }
+
+    .popover.is-open {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+
+    .popover-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+
+    .popover-title {
+      font-family: var(--serif);
+      font-size: 15.5px;
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--ink);
+      margin: 0 0 8px;
+    }
+
+    .popover-summary {
+      font-size: 13.5px;
+      line-height: 1.6;
+      color: var(--ink-secondary);
+      margin: 0 0 12px;
+    }
+
+    .popover-sources {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+
+    .popover-hint {
+      margin-left: auto;
+      font-family: var(--mono);
+      font-size: 10.5px;
+      color: var(--ink-muted);
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 56px 20px;
+      color: var(--ink-muted);
+      font-size: 14px;
+      border: 1px dashed var(--border-strong);
+      border-radius: 8px;
+      background: var(--surface);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 20px 0 40px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    footer a {
+      color: var(--ink-secondary);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    @media (max-width: 640px) {
+      :root {
+        --date-col: 58px;
+        --rail-col: 22px;
+      }
+
+      .masthead {
+        padding: 28px 0 18px;
+      }
+
+      .masthead-top {
+        flex-direction: column;
+      }
+
+      .chart-grid {
+        gap: 4px;
+      }
+
+      .chart-track {
+        height: 44px;
+      }
+
+      .card-row {
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .right-controls {
+        width: 100%;
+        justify-content: space-between;
+      }
+
+      .search-input {
+        max-width: none;
+        flex: 1;
+      }
+
+      .popover {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <header class="masthead">
+      <div class="masthead-top">
+        <div>
+          <div class="kicker" id="kicker">2026 Public Record · Apr – Dec 2026</div>
+          <h1 id="page-title">BYD 2026 Negative News Archive</h1>
+          <p class="subtitle" id="page-subtitle">
+            Chronological log of publicly reported incidents involving BYD in 2026. Hover over an entry for details, or
+            click to open the original source.
+          </p>
+        </div>
+        <div class="header-actions">
+          <div class="lang-toggle" role="group" aria-label="Language">
+            <button type="button" class="lang-btn" id="btn-en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" id="btn-zh" aria-pressed="false">中文</button>
+          </div>
+          <a class="repo-link" href="https://github.com/RedAbraham/byd-2026-negative-news" target="_blank"
+            rel="noopener noreferrer">
+            GitHub ↗
+          </a>
+        </div>
+      </div>
+      <p class="disclaimer" id="disclaimer">
+        Compiled from public media reports, regulatory notices, and archived social posts. Entries marked as Unverified
+        have not been confirmed by officials or authoritative outlets.
+      </p>
+    </header>
+
+    <section class="chart-section" aria-labelledby="chart-title">
+      <div class="chart-header">
+        <span class="chart-title" id="chart-title">Monthly Distribution</span>
+        <span class="chart-meta" id="chart-meta">57 events · Click a month to jump</span>
+      </div>
+      <div class="chart-grid" id="monthly-chart" role="navigation" aria-label="Monthly distribution chart"></div>
+    </section>
+  </div>
+
+  <div class="controls-wrap">
+    <div class="container">
+      <div class="controls">
+        <div class="filter-group" role="group" aria-label="Filter by category">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">
+            <span id="lbl-filter-all">All</span>
+            <span class="pill-count" id="cnt-all">0</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="quality" aria-pressed="false">
+            <span id="lbl-filter-quality">Quality</span>
+            <span class="pill-count" id="cnt-quality">0</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="human_rights" aria-pressed="false">
+            <span id="lbl-filter-hr">Human Rights</span>
+            <span class="pill-count" id="cnt-hr">0</span>
+          </button>
+        </div>
+
+        <div class="right-controls">
+          <input type="search" id="search-input" class="search-input" placeholder="Search events..."
+            aria-label="Search events" />
+          <button type="button" class="sort-btn" id="sort-btn" aria-label="Toggle sort order">
+            ↑ Oldest
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <main id="timeline-root" aria-live="polite"></main>
+
+    <footer>
+      <span id="footer-note">Data source: data/events.json · Last updated 2026-12-24</span>
+      <span>
+        <a href="https://github.com/RedAbraham/byd-2026-negative-news/blob/main/README.md" target="_blank"
+          rel="noopener noreferrer" id="footer-readme">README (EN)</a>
+        ·
+        <a href="https://github.com/RedAbraham/byd-2026-negative-news/blob/main/README.zh-CN.md" target="_blank"
+          rel="noopener noreferrer" id="footer-readme-zh">中文说明</a>
+        ·
+        <a href="https://github.com/RedAbraham/byd-2026-negative-news/blob/main/LICENSE" target="_blank"
+          rel="noopener noreferrer">MIT License</a>
+      </span>
+    </footer>
+  </div>
+
+  <div class="popover" id="detail-popover" role="tooltip" aria-hidden="true"></div>
+
+  <script>
+    (() => {
+      const MONTHS = ["04", "05", "06", "07", "08", "09", "10", "11", "12"];
+      const MONTH_LABELS = {
+        en: {
+          "04": { short: "Apr", full: "April 2026" },
+          "05": { short: "May", full: "May 2026" },
+          "06": { short: "Jun", full: "June 2026" },
+          "07": { short: "Jul", full: "July 2026" },
+          "08": { short: "Aug", full: "August 2026" },
+          "09": { short: "Sep", full: "September 2026" },
+          "10": { short: "Oct", full: "October 2026" },
+          "11": { short: "Nov", full: "November 2026" },
+          "12": { short: "Dec", full: "December 2026" }
+        },
+        zh: {
+          "04": { short: "4月", full: "2026年 4月" },
+          "05": { short: "5月", full: "2026年 5月" },
+          "06": { short: "6月", full: "2026年 6月" },
+          "07": { short: "7月", full: "2026年 7月" },
+          "08": { short: "8月", full: "2026年 8月" },
+          "09": { short: "9月", full: "2026年 9月" },
+          "10": { short: "10月", full: "2026年 10月" },
+          "11": { short: "11月", full: "2026年 11月" },
+          "12": { short: "12月", full: "2026年 12月" }
+        }
+      };
+
+      const I18N = {
+        en: {
+          docTitle: "BYD 2026 Negative News Archive",
+          kicker: "2026 Public Record · Apr – Dec 2026",
+          title: "BYD 2026 Negative News Archive",
+          subtitle: "Chronological log of publicly reported incidents involving BYD in 2026. Hover over an entry for details, or click to open the original source.",
+          disclaimer: "Compiled from public media reports, regulatory notices, and archived social posts. Entries marked as Unverified have not been confirmed by officials or authoritative outlets.",
+          chartTitle: "Monthly Distribution",
+          chartMeta: (n) => `${n} ${n === 1 ? "event" : "events"} · Click a month to jump`,
+          all: "All",
+          quality: "Quality",
+          human_rights: "Human Rights",
+          unverified: "Unverified",
+          searchPlaceholder: "Search events...",
+          sortAsc: "↑ Oldest",
+          sortDesc: "↓ Newest",
+          monthCount: (n) => `${n} ${n === 1 ? "entry" : "entries"}`,
+          archiveLabel: "Local Archive",
+          clickHint: "Click card to open source ↗",
+          empty: "No matching events found.",
+          loadError: "Failed to load data/events.json.",
+          footerNote: "Data source: data/events.json · Latest entry 2026-12-24",
+          noSources: "No direct link attached"
+        },
+        zh: {
+          docTitle: "比亚迪 2026 负面新闻记录",
+          kicker: "2026 公开记录 · 2026年4月 – 12月",
+          title: "比亚迪 2026 负面新闻记录",
+          subtitle: "按时间正序整理的 2026 年比亚迪公开负面新闻记录。鼠标悬停节点查看详情，点击跳转原始信息链接。",
+          disclaimer: "整理自公开媒体报道、监管通报及社交媒体存档。标注「待核实」的条目尚无官方或权威媒体证实。",
+          chartTitle: "月份分布",
+          chartMeta: (n) => `共 ${n} 条记录 · 点击月份快速跳转`,
+          all: "全部",
+          quality: "质量",
+          human_rights: "人权",
+          unverified: "待核实",
+          searchPlaceholder: "搜索事件标题或详情…",
+          sortAsc: "↑ 正序",
+          sortDesc: "↓ 倒序",
+          monthCount: (n) => `${n} 条`,
+          archiveLabel: "查看本地存档",
+          clickHint: "点击卡片跳转原文 ↗",
+          empty: "没有找到匹配的记录。",
+          loadError: "无法加载 data/events.json 数据文件。",
+          footerNote: "数据源：data/events.json · 最新收录至 2026-12-24",
+          noSources: "暂无外链"
+        }
+      };
+
+      const params = new URLSearchParams(window.location.search);
+      const urlLang = params.get("lang");
+      const savedLang = (() => {
+        try { return localStorage.getItem("byd_archive_lang"); } catch { return null; }
+      })();
+
+      const state = {
+        events: [],
+        lang: urlLang === "zh" || urlLang === "en" ? urlLang : (savedLang === "zh" ? "zh" : "en"),
+        filter: "all",
+        query: "",
+        sort: "asc",
+        activeMonth: null
+      };
+
+      const canHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+      const els = {
+        kicker: document.getElementById("kicker"),
+        title: document.getElementById("page-title"),
+        subtitle: document.getElementById("page-subtitle"),
+        disclaimer: document.getElementById("disclaimer"),
+        chartTitle: document.getElementById("chart-title"),
+        chartMeta: document.getElementById("chart-meta"),
+        chart: document.getElementById("monthly-chart"),
+        timeline: document.getElementById("timeline-root"),
+        btnEn: document.getElementById("btn-en"),
+        btnZh: document.getElementById("btn-zh"),
+        lblAll: document.getElementById("lbl-filter-all"),
+        lblQuality: document.getElementById("lbl-filter-quality"),
+        lblHr: document.getElementById("lbl-filter-hr"),
+        cntAll: document.getElementById("cnt-all"),
+        cntQuality: document.getElementById("cnt-quality"),
+        cntHr: document.getElementById("cnt-hr"),
+        search: document.getElementById("search-input"),
+        sortBtn: document.getElementById("sort-btn"),
+        footerNote: document.getElementById("footer-note"),
+        popover: document.getElementById("detail-popover")
+      };
+
+      let hideTimer = null;
+      let hoveredItemEl = null;
+
+      function escapeHtml(str) {
+        return String(str ?? "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      function safeUrl(url) {
+        if (!url) return null;
+        if (url.startsWith("https://") || url.startsWith("http://") || url.startsWith("archives/")) {
+          return url;
+        }
+        return null;
+      }
+
+      function getFilteredEvents() {
+        const q = state.query.trim().toLowerCase();
+        const filtered = state.events.filter((ev) => {
+          if (state.filter !== "all" && !ev.tags.includes(state.filter)) return false;
+          if (!q) return true;
+          const hay = [ev.title_en, ev.title_zh, ev.summary_en, ev.summary_zh, ev.date].join(" ").toLowerCase();
+          return hay.includes(q);
+        });
+        filtered.sort((a, b) => {
+          const ka = `${a.date} ${a.time}`;
+          const kb = `${b.date} ${b.time}`;
+          return state.sort === "asc" ? ka.localeCompare(kb) : kb.localeCompare(ka);
+        });
+        return filtered;
+      }
+
+      function renderStaticCopy() {
+        const t = I18N[state.lang];
+        document.documentElement.lang = state.lang === "zh" ? "zh-CN" : "en";
+        document.title = t.docTitle;
+        els.kicker.textContent = t.kicker;
+        els.title.textContent = t.title;
+        els.subtitle.textContent = t.subtitle;
+        els.disclaimer.textContent = t.disclaimer;
+        els.chartTitle.textContent = t.chartTitle;
+        els.lblAll.textContent = t.all;
+        els.lblQuality.textContent = t.quality;
+        els.lblHr.textContent = t.human_rights;
+        els.search.placeholder = t.searchPlaceholder;
+        els.search.setAttribute("aria-label", t.searchPlaceholder);
+        els.sortBtn.textContent = state.sort === "asc" ? t.sortAsc : t.sortDesc;
+        els.footerNote.textContent = t.footerNote;
+        els.btnEn.setAttribute("aria-pressed", String(state.lang === "en"));
+        els.btnZh.setAttribute("aria-pressed", String(state.lang === "zh"));
+
+        document.querySelectorAll(".filter-btn").forEach((btn) => {
+          btn.setAttribute("aria-pressed", String(btn.dataset.filter === state.filter));
+        });
+      }
+
+      function updateFilterCounts() {
+        els.cntAll.textContent = state.events.length;
+        els.cntQuality.textContent = state.events.filter((e) => e.tags.includes("quality")).length;
+        els.cntHr.textContent = state.events.filter((e) => e.tags.includes("human_rights")).length;
+      }
+
+      function renderChart(filtered) {
+        const t = I18N[state.lang];
+        const counts = Object.fromEntries(MONTHS.map((m) => [m, 0]));
+        filtered.forEach((ev) => {
+          const m = ev.date.slice(5, 7);
+          if (counts[m] !== undefined) counts[m] += 1;
+        });
+        const maxCount = Math.max(1, ...Object.values(counts));
+        els.chartMeta.textContent = t.chartMeta(filtered.length);
+
+        const order = state.sort === "asc" ? MONTHS : [...MONTHS].reverse();
+        els.chart.innerHTML = order.map((m) => {
+          const c = counts[m];
+          const pct = c === 0 ? 0 : Math.max(10, Math.round((c / maxCount) * 100));
+          const label = MONTH_LABELS[state.lang][m].short;
+          const activeClass = state.activeMonth === m ? " is-active" : "";
+          return `
+            <button
+              type="button"
+              class="chart-col${activeClass}"
+              data-month="${m}"
+              ${c === 0 ? "disabled" : ""}
+              aria-label="${escapeHtml(MONTH_LABELS[state.lang][m].full)}: ${c}"
+            >
+              <span class="chart-count">${c}</span>
+              <span class="chart-track">
+                <span class="chart-bar" style="height:${pct}%"></span>
+              </span>
+              <span class="chart-label">${escapeHtml(label)}</span>
+            </button>
+          `;
+        }).join("");
+
+        els.chart.querySelectorAll(".chart-col").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const m = btn.dataset.month;
+            state.activeMonth = m;
+            const target = document.getElementById(`month-2026-${m}`);
+            if (target) {
+              target.scrollIntoView({ behavior: "smooth", block: "start" });
+              const heading = target.querySelector(".month-heading");
+              if (heading) {
+                heading.classList.add("is-highlighted");
+                window.setTimeout(() => heading.classList.remove("is-highlighted"), 1400);
+              }
+            }
+            els.chart.querySelectorAll(".chart-col").forEach((b) => b.classList.toggle("is-active", b.dataset.month === m));
+          });
+        });
+      }
+
+      function renderBadges(ev) {
+        const t = I18N[state.lang];
+        const parts = [];
+        if (ev.tags.includes("quality")) {
+          parts.push(`<span class="badge badge-quality">${escapeHtml(t.quality)}</span>`);
+        }
+        if (ev.tags.includes("human_rights")) {
+          parts.push(`<span class="badge badge-hr">${escapeHtml(t.human_rights)}</span>`);
+        }
+        if (ev.verified === false) {
+          parts.push(`<span class="badge badge-unverified">${escapeHtml(t.unverified)}</span>`);
+        }
+        return parts.join("");
+      }
+
+      function renderSourceLinks(ev) {
+        const t = I18N[state.lang];
+        const links = (ev.sources || [])
+          .map((s) => {
+            const href = safeUrl(s.url);
+            if (!href) return "";
+            return `<a class="source-chip" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(s.label)} ↗</a>`;
+          })
+          .filter(Boolean);
+        if (ev.archive) {
+          const href = safeUrl(ev.archive);
+          if (href) {
+            links.push(`<a class="source-chip source-chip-archive" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t.archiveLabel)} ↗</a>`);
+          }
+        }
+        return links.length ? links.join("") : `<span class="popover-hint">${escapeHtml(t.noSources)}</span>`;
+      }
+
+      function showPopover(ev, anchorEl) {
+        if (!canHover) return;
+        clearTimeout(hideTimer);
+        const t = I18N[state.lang];
+        const title = state.lang === "zh" ? ev.title_zh : ev.title_en;
+        const summary = state.lang === "zh" ? ev.summary_zh : ev.summary_en;
+
+        els.popover.innerHTML = `
+          <div class="popover-head">
+            <span>${escapeHtml(ev.date)} ${escapeHtml(ev.time)}</span>
+            <span>${renderBadges(ev)}</span>
+          </div>
+          <h3 class="popover-title">${escapeHtml(title)}</h3>
+          <p class="popover-summary">${escapeHtml(summary)}</p>
+          <div class="popover-sources">
+            ${renderSourceLinks(ev)}
+            <span class="popover-hint">${escapeHtml(t.clickHint)}</span>
+          </div>
+        `;
+        els.popover.classList.add("is-open");
+        els.popover.setAttribute("aria-hidden", "false");
+
+        const rect = anchorEl.getBoundingClientRect();
+        const popRect = els.popover.getBoundingClientRect();
+        const margin = 12;
+
+        let left = rect.left + 16;
+        if (left + popRect.width > window.innerWidth - margin) {
+          left = Math.max(margin, window.innerWidth - popRect.width - margin);
+        }
+
+        let top = rect.bottom + 8;
+        if (top + popRect.height > window.innerHeight - margin) {
+          const above = rect.top - popRect.height - 8;
+          top = above >= margin ? above : Math.max(margin, window.innerHeight - popRect.height - margin);
+        }
+
+        els.popover.style.left = `${left}px`;
+        els.popover.style.top = `${top}px`;
+      }
+
+      function scheduleHidePopover() {
+        clearTimeout(hideTimer);
+        hideTimer = window.setTimeout(() => {
+          els.popover.classList.remove("is-open");
+          els.popover.setAttribute("aria-hidden", "true");
+          if (hoveredItemEl) {
+            hoveredItemEl.classList.remove("is-hovered");
+            hoveredItemEl = null;
+          }
+        }, 380);
+      }
+
+      function hidePopoverImmediately() {
+        clearTimeout(hideTimer);
+        els.popover.classList.remove("is-open");
+        els.popover.setAttribute("aria-hidden", "true");
+        if (hoveredItemEl) {
+          hoveredItemEl.classList.remove("is-hovered");
+          hoveredItemEl = null;
+        }
+      }
+
+      function renderTimeline(filtered) {
+        const t = I18N[state.lang];
+        if (!filtered.length) {
+          els.timeline.innerHTML = `<div class="empty-state">${escapeHtml(t.empty)}</div>`;
+          return;
+        }
+
+        const groups = new Map();
+        filtered.forEach((ev) => {
+          const m = ev.date.slice(5, 7);
+          if (!groups.has(m)) groups.set(m, []);
+          groups.get(m).push(ev);
+        });
+
+        const byId = new Map(filtered.map((e) => [e.id, e]));
+        const html = [];
+
+        for (const [m, items] of groups.entries()) {
+          const monthHeading = MONTH_LABELS[state.lang][m]?.full || `2026-${m}`;
+          const listHtml = items.map((ev) => {
+            const title = state.lang === "zh" ? ev.title_zh : ev.title_en;
+            const summary = state.lang === "zh" ? ev.summary_zh : ev.summary_en;
+            const primaryHref = safeUrl(ev.sources?.[0]?.url) || safeUrl(ev.archive) || "#";
+            const day = ev.date.slice(5);
+            const hasQ = ev.tags.includes("quality");
+            const hasHr = ev.tags.includes("human_rights");
+
+            return `
+              <li class="timeline-item" data-id="${escapeHtml(ev.id)}" data-has-quality="${hasQ}" data-has-hr="${hasHr}">
+                <div class="timeline-date">
+                  <span class="day">${escapeHtml(day)}</span>
+                  <span class="time">${escapeHtml(ev.time)}</span>
+                </div>
+                <div class="timeline-rail" aria-hidden="true">
+                  <span class="timeline-dot"></span>
+                </div>
+                <div class="card-slot">
+                  <a
+                    class="event-card"
+                    href="${escapeHtml(primaryHref)}"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-id="${escapeHtml(ev.id)}"
+                  >
+                    <div class="card-row">
+                      <h3 class="card-title">${escapeHtml(title)}</h3>
+                      ${renderBadges(ev) ? `<div class="card-meta">${renderBadges(ev)}</div>` : ""}
+                    </div>
+                    <div class="inline-detail">
+                      <div>${escapeHtml(summary)}</div>
+                      <div class="inline-links">${renderSourceLinks(ev)}</div>
+                    </div>
+                  </a>
+                </div>
+              </li>
+            `;
+          }).join("");
+
+          html.push(`
+            <section class="month-group" id="month-2026-${m}">
+              <h2 class="month-heading">
+                <span>${escapeHtml(monthHeading)}</span>
+                <span class="month-heading-count">${escapeHtml(t.monthCount(items.length))}</span>
+              </h2>
+              <ol class="timeline-list">${listHtml}</ol>
+            </section>
+          `);
+        }
+
+        els.timeline.innerHTML = html.join("");
+
+        els.timeline.querySelectorAll(".timeline-item").forEach((item) => {
+          const ev = byId.get(item.dataset.id);
+          const card = item.querySelector(".event-card");
+          if (!ev || !card) return;
+
+          if (canHover) {
+            item.addEventListener("mouseenter", () => {
+              if (hoveredItemEl && hoveredItemEl !== item) {
+                hoveredItemEl.classList.remove("is-hovered");
+              }
+              hoveredItemEl = item;
+              item.classList.add("is-hovered");
+              showPopover(ev, card);
+            });
+            item.addEventListener("mouseleave", scheduleHidePopover);
+            card.addEventListener("focus", () => {
+              item.classList.add("is-hovered");
+              hoveredItemEl = item;
+              showPopover(ev, card);
+            });
+            card.addEventListener("blur", scheduleHidePopover);
+          } else {
+            card.addEventListener("click", (e) => {
+              if (e.target.closest(".source-chip")) return;
+              if (!item.classList.contains("is-expanded")) {
+                e.preventDefault();
+                els.timeline.querySelectorAll(".timeline-item.is-expanded").forEach((other) => {
+                  if (other !== item) other.classList.remove("is-expanded");
+                });
+                item.classList.add("is-expanded");
+              }
+            });
+          }
+        });
+      }
+
+      function render() {
+        hidePopoverImmediately();
+        renderStaticCopy();
+        updateFilterCounts();
+        const filtered = getFilteredEvents();
+        renderChart(filtered);
+        renderTimeline(filtered);
+      }
+
+      els.popover.addEventListener("mouseenter", () => clearTimeout(hideTimer));
+      els.popover.addEventListener("focusin", () => clearTimeout(hideTimer));
+      els.popover.addEventListener("mouseleave", scheduleHidePopover);
+      window.addEventListener("scroll", hidePopoverImmediately, { passive: true });
+      window.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") hidePopoverImmediately();
+      });
+
+      function setLang(lang) {
+        state.lang = lang;
+        try { localStorage.setItem("byd_archive_lang", lang); } catch { }
+        render();
+      }
+
+      els.btnEn.addEventListener("click", () => setLang("en"));
+      els.btnZh.addEventListener("click", () => setLang("zh"));
+
+      document.querySelectorAll(".filter-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.filter = btn.dataset.filter;
+          render();
+        });
+      });
+
+      els.search.addEventListener("input", (e) => {
+        state.query = e.target.value;
+        render();
+      });
+
+      els.sortBtn.addEventListener("click", () => {
+        state.sort = state.sort === "asc" ? "desc" : "asc";
+        render();
+      });
+
+      fetch("data/events.json")
+        .then((res) => {
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          return res.json();
+        })
+        .then((data) => {
+          state.events = Array.isArray(data) ? data : [];
+          render();
+        })
+        .catch(() => {
+          renderStaticCopy();
+          els.timeline.innerHTML = `<div class="empty-state">${escapeHtml(I18N[state.lang].loadError)}</div>`;
+        });
+    })();
+  </script>
+</body>
+
+</html>
