@@ -1,53 +1,66 @@
-# 比亚迪28岁员工"贾兆虎"事件公开信息与消息源存档
+# Archive: Public Information & Sources on the Death of BYD Engineer Jia Zhaohu (Unverified)
 
-**存档时间**：2026年12月21日
+[**English**](README.md) | [中文](README.zh-CN.md)
 
-**存档说明**：因相关讨论多分布在半封闭社区或可能面临删帖，本档案汇总目前已公开检索到的专利记录、跨平台讨论链接及原始截图文字摘录。内容严格区分"已独立核实信息"与"网传待核实信息"。
+**Archived:** December 21, 2026 (updated with supplementary post from December 23, 2026)
 
-# 一、核查结论与证据边界
+**Purpose:** Because much of the discussion occurred in semi-closed communities or risked deletion, this archive collects publicly searchable patent records, cross-platform discussion links, and transcriptions of backed-up screenshots. It strictly separates **independently verifiable facts** from **unverified online claims**.
 
-* **已可独立核实的信息**：  
-  * **专利身份**：经公开专利库检索，"贾兆虎"确为比亚迪股份有限公司多项发明专利的共同发明人（同列发明人包括孙宪猛、孙震、刘炎、肖斌等），技术方向涉及悬架系统、自润滑衬垫/轴承、直线电机。  
-  * **跨平台集中传播**：2026年12月17日至21日期间，小红书、脉脉、知乎、新浪微博、NGA及海外频道均集中出现关于其28岁离世及网传生前群聊截图的讨论。  
-* **尚未获权威独立证实的信息**：  
-  * 截至2026年12月21日，未见主流财经/社会媒体、卫健/人社/应急/警方官方通报、医院诊断报告或比亚迪官方声明确认具体死因及是否属于工伤/职业病。  
-  * 网传 `jzh` 群聊截图的真实性及完整性尚待证实（知乎答主 `Liveus` 亦提示"现在AI时代，这聊天记录也可能是伪造的"）。  
-  * 聊天截图中 `jzh` 本人在回复"能查出来是啥中毒不"时明确表示"没有啊"，目前无确诊重金属中毒的医学证据。
+---
 
-# 二、公开专利库记录
+## 1. Verification Summary & Evidence Boundaries
 
-| 专利/平台 | 专利权人 | 共同发明人 | 技术方向 | 链接 |
-| :---- | :---- | :---- | :---- | :---- |
-| PatentGuru（孙震名下专利页） | 比亚迪股份有限公司 | 孙宪猛、孙震、刘炎、肖斌、贾兆虎 | 悬架系统、自润滑轴承、直线电机（IPC: F16C33/10） | [查看 PatentGuru](https://www.patentguru.com/inventor/%E5%AD%99%E9%9C%87?page=11) |
-| PatentGuru（IPC分类页） | 比亚迪股份有限公司 | 孙宪猛、刘炎、孙震、肖斌、贾兆虎 | 自润滑衬垫、轴承、电机及车辆（IPC: F16C33/18） | [查看 PatentGuru](https://www.patentguru.com/ipc/f16c33-18) |
-| 技高网专利页 | 比亚迪股份有限公司 | 孙宪猛、刘炎、孙震、肖斌、贾兆虎 | 搭载直线电机的主动悬架相关技术 | [查看 技高网](https://www.jigao616.com/zhuanlijieshao_46579631.aspx) |
+* **Independently verifiable information:**
+  * **Patent identity:** Public patent databases confirm that "Jia Zhaohu" (贾兆虎) is a co-inventor on multiple invention patents assigned to BYD Co., Ltd. (alongside Sun Xianmeng, Sun Zhen, Liu Yan, Xiao Bin, etc.), covering suspension systems, self-lubricating liners/bearings, and linear motors.
+  * **Cross-platform spread:** Between December 17 and 21, 2026, discussions about the death of a 28-year-old BYD employee and circulated pre-death group-chat screenshots appeared widely on Xiaohongshu, Maimai, Zhihu, Sina Weibo, NGA, and overseas forums.
+* **Claims NOT independently confirmed by authoritative sources:**
+  * As of December 21, 2026, no mainstream media outlet, government authority (health, labor, emergency management, or police), hospital diagnostic report, or official BYD statement had confirmed the cause of death or whether it was work-related / an occupational disease.
+  * The authenticity and completeness of the circulated `jzh` group-chat screenshots remain unverified (Zhihu contributor `Liveus` also noted that in the AI era, chat screenshots could be fabricated).
+  * In those same screenshots, when asked whether doctors could identify any specific toxin ("能查出来是啥中毒不"), `jzh` explicitly replied "no" ("没有啊"). There is currently no medical evidence confirming heavy-metal poisoning.
 
-# 三、多平台讨论与消息源清单
+---
 
-* **新浪新闻 / 微博（汽车博主"古风悠存"，2026-12-18 03:33）**：[轻轻记在这里：贾兆虎的专利与传闻，愿牵挂他的人节哀](https://www.sina.cn/news/detail/5377318216532425.html) — 基于公开专利记录确认其为比亚迪4件专利发明人，并梳理网传离世传闻。  
-* **新浪新闻 / 微博（汽车博主"类星频道"，2026-12-18 12:38）**：[28 岁大厂员工走了，生前群聊：治好了看看能不能工伤跑路](https://www.sina.cn/news/detail/5377455233961267.html) — 转引"打工人自救指南"内容，提及28岁、刚工作三年、因病去世及群聊截图核心表述。  
-* **NGA 玩家社区（2026-12-17 21:35 起）**：[比亚迪贾兆虎公开能看到的（第1页）](https://bbs.nga.cn/read.php?tid=48130618) ｜ [第2页讨论](https://bbs.nga.cn/read.php?tid=48130618&page=2) — 附有多张专利与聊天截图，讨论研发岗位是否可能存在重金属/有机溶剂暴露风险。  
-* **知乎问题与回答**：[如何看待比亚迪员工贾兆虎疑似中毒身亡？](https://www.zhihu.com/question/2117601490433004875/answer/2118266348858090951?share_code=p0QbStxomyyZ&utm_psn=2118323703243084662)（答主 `Liveus`，浙江，贴出网传 `jzh` 群聊长截图）。  
-* **海外转引与存档（2026-12-19）**：[Geph 论坛转载（含 Telegram"李老师不是你老师"摘要）](https://community.geph.io/t/topic/23563) — 标注网传聊天记录时间为2026年6月5日、悼念帖时间为12月10日。
+## 2. Public Patent Records
 
-# 四、同目录已备份的原始截图及核心文字摘录
+| Platform / Record | Assignee | Co-inventors | Technical Field | Link |
+| :--- | :--- | :--- | :--- | :--- |
+| PatentGuru (Sun Zhen patent list) | BYD Co., Ltd. | Sun Xianmeng, Sun Zhen, Liu Yan, Xiao Bin, Jia Zhaohu | Suspension systems, self-lubricating bearings, linear motors (IPC: F16C33/10) | [View PatentGuru](https://www.patentguru.com/inventor/%E5%AD%99%E9%9C%87?page=11) |
+| PatentGuru (IPC classification page) | BYD Co., Ltd. | Sun Xianmeng, Liu Yan, Sun Zhen, Xiao Bin, Jia Zhaohu | Self-lubricating liners, bearings, motors & vehicles (IPC: F16C33/18) | [View PatentGuru](https://www.patentguru.com/ipc/f16c33-18) |
+| Jigao616 patent page | BYD Co., Ltd. | Sun Xianmeng, Liu Yan, Sun Zhen, Xiao Bin, Jia Zhaohu | Active suspension technology with linear motors | [View Jigao616](https://www.jigao616.com/zhuanlijieshao_46579631.aspx) |
 
-本文件夹内已永久保存4张原始图片备份：
+---
 
-* **01\_脉脉讨论截图\_贾工去世原因提问与评论.webp**（[查看原图](https://drive.google.com/file/d/1ZXorqm_LzSCMQYhWVtYobjl3lK8lM2QB/view?usp=drivesdk)）  
-  * 原帖（`AAA爱哭鬼传灾哥`）：询问"比亚迪贾工的去世原因是肺炎吗"。  
-  * 评论1（`妙瓦迪的牛马在牢房`）：称"是重金属中毒 都是在公司里得的"。  
-  * 评论2（`在非洲打黑工的丁义珍`）：称"不知道，讣告说是意外，早上看有个帖子下面说是肾病五期，透析期间意外摔了后脑，真假难辨"。  
-* **02\_小红书家属悼念帖截图\_贾\_28岁弟弟.jpg**（[查看原图](https://drive.google.com/file/d/1KJQyb04MKF4tzEA5BLJR-qZ-58aDteSX/view?usp=drivesdk)）  
-  * 昵称`贾`（点赞1278、评论428、收藏202、转发115，含 `maimai.cn` 转载水印）。  
-  * 核心内容：自称28岁弟弟，高中沧一中，本科合肥工业大学，研究生北京理工大学，就职于 `B*D`；称"他病了从不说句疼，明明指标都正常，我们刚从济南检查的啊……可是他12月10号却走了，在医院门口走了……11号我爸自己给他拔了管"。（注：原文未指控"重金属中毒"或"因工死亡"。）  
-* **03\_知乎回答与jzh群聊记录长截图.jpg**（[查看原图](https://drive.google.com/file/d/1CJhT7qeOdh9K7e9Wft-QocnVmkCQ_bXi/view?usp=drivesdk)）  
-  * 知乎答主 `Liveus` 贴出多张群聊截图（发言人昵称 `jzh`）：  
-    * 提及从坪山转至港大医院（香港大学深圳医院），症状为"没劲，吐，拉了两天"，曾进 ICU、做腹穿刺病理；  
-    * 吐槽"深圳工厂这边没什么劳保可言""丝毫劳保措施没有 除了防砸鞋套""治好了看看能不能工伤跑路了"；  
-    * 提及有机物/化工原料/装修材料及"d6 57 59的味道，经常做什么爆炸实验"，以及"坪山医院医生说好多比亚迪同事在那透析""三年一体检到时候早玩几把的了"；  
-    * 被问"能查出来是啥中毒不"时回复"大哥我打字很耗能量很累的，没有啊"。  
-* **04\_小红书补充说明截图\_虎哥\_病因排查经过.jpg**（[查看原图](https://drive.google.com/file/d/1m5umcETTo0r9VEaENHWk9NzisAnvzsEf/view?usp=drivesdk)）  
-  * 作者`虎哥`（带 \#贾工 标签及平台“笔记存在医学诊疗内容，请注意鉴别真实性”提示，右下角含 `知乎 @长期原神` 水印）。  
-  * 核心文字摘录：“基于大家对我在\*音发的他指标正常，是我们11月去济南千佛山做的亲属匹配的指标。对于他这个病因最开始坪山那边怀疑是中毒，并没有确诊就转港大了。转到港大去那边怀疑是血管炎可后来也排除了，做了基因检测排除遗传（我们家族里面也没有这个病），我那会问医生了我们这个病因是啥他们也没说出来！”（补充时间：2026年12月23日）
+## 3. Cross-Platform Discussions & Source Links
 
+* **Sina News / Weibo (auto blogger "古风悠存", 2026-12-18 03:33):** [轻轻记在这里：贾兆虎的专利与传闻，愿牵挂他的人节哀](https://www.sina.cn/news/detail/5377318216532425.html) — Confirms co-inventorship on 4 BYD patents via public patent databases and summarizes circulating rumors.
+* **Sina News / Weibo (auto blogger "类星频道", 2026-12-18 12:38):** [28 岁大厂员工走了，生前群聊：治好了看看能不能工伤跑路](https://www.sina.cn/news/detail/5377455233961267.html) — Re-posts material describing a 28-year-old employee three years into the job who passed away after illness, citing key lines from the circulated chat screenshots.
+* **NGA Forum (from 2026-12-17 21:35):** [Page 1](https://bbs.nga.cn/read.php?tid=48130618) | [Page 2](https://bbs.nga.cn/read.php?tid=48130618&page=2) — Includes patent and chat screenshots and discusses whether R&D roles could involve heavy-metal or organic-solvent exposure.
+* **Zhihu Q&A:** [如何看待比亚迪员工贾兆虎疑似中毒身亡？](https://www.zhihu.com/question/2117601490433004875/answer/2118266348858090951?share_code=p0QbStxomyyZ&utm_psn=2118323703243084662) (answer by `Liveus`, Zhejiang, attaching the long screenshot of the circulated `jzh` group chat).
+* **Overseas Mirror (2026-12-19):** [Geph Forum repost (citing Telegram summary)](https://community.geph.io/t/topic/23563) — Notes the circulated chat timestamp as June 5, 2026, and the memorial post as December 10, 2026.
+
+---
+
+## 4. Backed-Up Screenshots & Key Text Excerpts
+
+Four original screenshot files are stored directly in this folder:
+
+* **01_脉脉讨论截图_贾工去世原因提问与评论.webp** — [View file](01_脉脉讨论截图_贾工去世原因提问与评论.webp)
+  * Post (`AAA爱哭鬼传灾哥`): Asked whether BYD engineer Jia's cause of death was pneumonia.
+  * Comment 1 (`妙瓦迪的牛马在牢房`): Claimed "heavy-metal poisoning, all contracted at the company."
+  * Comment 2 (`在非洲打黑工的丁义珍`): Said "don't know — the obituary called it an accident; another post mentioned stage-5 kidney disease and falling during dialysis, hard to tell what's true."
+* **02_小红书家属悼念帖截图_贾_28岁弟弟.jpg** — [View file](02_小红书家属悼念帖截图_贾_28岁弟弟.jpg)
+  * Account `贾` (1,278 likes, 428 comments, 202 saves, 115 shares; includes a `maimai.cn` repost watermark).
+  * Summary: Describes a 28-year-old younger brother (Cangzhou No. 1 High School, Hefei University of Technology B.S., Beijing Institute of Technology M.S., employed at `B*D`) who never complained of pain and passed away outside the hospital on December 10, with life support removed on December 11. *(Note: this post does not allege heavy-metal poisoning or work-related death.)*
+* **03_知乎回答与jzh群聊记录长截图.jpg** — [View file](03_知乎回答与jzh群聊记录长截图.jpg)
+  * Long screenshot posted by Zhihu user `Liveus` showing group-chat messages under the nickname `jzh`:
+    * Mentions transferring from Pingshan to HKU-Shenzhen Hospital with fatigue, vomiting, and two days of diarrhea, ICU admission, and abdominal biopsy/pathology;
+    * Complains of "virtually no protective gear in the Shenzhen factory besides anti-smash shoe covers" and says "if I recover, I'll see if I can claim work-injury and leave";
+    * Mentions organic/chemical/renovation odors, "explosion tests," hearing from a Pingshan hospital doctor that "many BYD colleagues do dialysis there," and "checkups only once every three years";
+    * Replies to "can they find out what poisoning it is?" with "typing takes too much energy and I'm exhausted — no."
+* **04_小红书补充说明截图_虎哥_病因排查经过.jpg** — [View file](04_小红书补充说明截图_虎哥_病因排查经过.jpg)
+  * Author `虎哥` (tagged `#贾工`, bearing a platform notice advising readers to verify medical content, and a `知乎 @长期原神` watermark).
+  * Summary: Explains that the "normal test results" mentioned earlier were from a November donor/compatibility screening in Jinan. Notes that Pingshan initially suspected poisoning without confirming it and transferred him to HKU-Shenzhen Hospital, where vasculitis was later ruled out and genetic testing ruled out hereditary disease — leaving doctors unable to state a definitive cause. *(Added December 23, 2026.)*
+
+---
+
+[← Back to Repository README](../../README.md)

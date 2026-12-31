@@ -17,7 +17,8 @@ def format_sources(ev: dict, lang: str) -> str:
     parts = [f"[{s['label']}]({s['url']})" for s in ev.get("sources", [])]
     if ev.get("archive"):
         label = "存档" if lang == "zh" else "Archive"
-        parts.append(f"[{label}]({ev['archive']})")
+        arch_path = ev["archive"].replace("README.md", "README.zh-CN.md") if lang == "zh" else ev["archive"]
+        parts.append(f"[{label}]({arch_path})")
     return " · ".join(parts) if parts else "—"
 
 
@@ -139,7 +140,7 @@ def build_zh(events: list[dict]) -> str:
         "",
         "## 本地存档",
         "",
-        "- [2026-12-21_比亚迪员工贾兆虎事件存档](archives/2026-12-21_比亚迪员工贾兆虎事件存档/README.md) — 公开信息、消息源记录与截图存档（待核实）。",
+        "- [2026-12-21_比亚迪员工贾兆虎事件存档](archives/2026-12-21_比亚迪员工贾兆虎事件存档/README.zh-CN.md) — 公开信息、消息源记录与截图存档（待核实）。",
         "",
         "## 许可说明",
         "",

@@ -1242,7 +1242,8 @@
 
       function resolveArchiveUrl(path) {
         if (!path || !path.startsWith("archives/")) return null;
-        return `https://github.com/RedAbraham/byd-2026-negative-news/blob/main/${encodeURI(path)}`;
+        const localized = state.lang === "zh" ? path.replace(/README\.md$/, "README.zh-CN.md") : path;
+        return `https://github.com/RedAbraham/byd-2026-negative-news/blob/main/${encodeURI(localized)}`;
       }
 
       function renderSourceLinks(ev) {

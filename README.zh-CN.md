@@ -83,13 +83,13 @@ byd-2026-negative-news/
 | `2026-12-19` | 捷豹路虎在澳大利亚起诉比亚迪Ti7涉嫌抄袭卫士外观并寻求禁售 | — | [ETAuto](https://auto.economictimes.indiatimes.com/news/industry/jlr-takes-byd-to-australian-court-over-alleged-defender-design-imitation-report/136850153) |
 | `2026-12-19` | 比亚迪匈牙利工地再曝劳工虐待指控：中国工人疑被迫退还部分工资，投产再延至2027年一季度 | 人权 | [Daily News Hungary](https://dailynewshungary.com/byd-hungary-factory-workers-labour-abuse/) |
 | `2026-12-21` | 西班牙希洪港遭风暴袭击引发大火，约320辆比亚迪新车受损（其中约255辆被烧毁） | 质量 | [Electric Vehicles](https://eletric-vehicles.com/byd/byd-shipment-hit-by-storm-and-fire-at-spanish-port-over-300-cars-damaged/) · [The Olive Press](https://www.theolivepress.es/spain-news/2026/12/20/gijon-car-fire-storm-diane/) |
-| `2026-12-21` | 比亚迪28岁员工贾兆虎离世引发劳保及疑似中毒争议（官方未回应，死因待核实） | 人权, 待核实 | [新浪新闻-古风悠存](https://www.sina.cn/news/detail/5377318216532425.html) · [新浪新闻-类星频道](https://www.sina.cn/news/detail/5377455233961267.html) · [NGA讨论](https://bbs.nga.cn/read.php?tid=48130618) · [存档](archives/2026-12-21_比亚迪员工贾兆虎事件存档/README.md) |
+| `2026-12-21` | 比亚迪28岁员工贾兆虎离世引发劳保及疑似中毒争议（官方不回应，死因无法落实） | 人权, 待核实 | [新浪新闻-古风悠存](https://www.sina.cn/news/detail/5377318216532425.html) · [新浪新闻-类星频道](https://www.sina.cn/news/detail/5377455233961267.html) · [NGA讨论](https://bbs.nga.cn/read.php?tid=48130618) · [存档](archives/2026-12-21_比亚迪员工贾兆虎事件存档/README.zh-CN.md) |
 | `2026-12-23` | 比亚迪匈牙利塞格德工厂因无暖气、无热水及鼠患投诉暂停装配至明年1月 | 人权 | [Electric Vehicles](https://eletric-vehicles.com/byd/byd-hungary-plant-workers-cite-no-heat-no-hot-water-and-rodents-before-halt/) |
 | `2026-12-24` | 匈牙利政府正式调查比亚迪塞格德工厂涉嫌无证违规装配及审批程序 | 人权, 质量 | [Free Malaysia Today / AFP](https://www.freemalaysiatoday.com/category/business/2026/12/24/hungary-probes-byd-plant-over-reports-of-unpermitted-production) · [GlobalChinaEV](https://www.globalchinaev.com/post/county-office-says-byds-szeged-plant-lacks-a-trial-operation-permit) |
 
 ## 本地存档
 
-- [2026-12-21_比亚迪员工贾兆虎事件存档](archives/2026-12-21_比亚迪员工贾兆虎事件存档/README.md) — 公开信息、消息源记录与截图存档（待核实）。
+- [2026-12-21_比亚迪员工贾兆虎事件存档](archives/2026-12-21_比亚迪员工贾兆虎事件存档/README.zh-CN.md) — 公开信息、消息源记录与截图存档（待核实）。
 
 ## 许可说明
 
